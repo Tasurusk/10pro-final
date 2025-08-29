@@ -1,0 +1,17 @@
+h1 {
+    background-color: rgb(49, 142, 193);
+    color:antiquewhite
+}
+
+.timer-view {
+    font-size: 100px;
+}
+
+button {
+    font-size: large;
+    margin: 5px;
+}
+
+h2 {
+    margin-top: 150px;
+}
